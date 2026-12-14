@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Free online photo, PDF and QR code tools. Compress images, convert images to PDF, render PDF pages to JPG and create QR codes.">
+<meta name="theme-color" content="#101828">
+<title>JEEVAN AI TOOLS – Free Photo, PDF & QR Tools</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-icon">J</span><span>JEEVAN <b>AI TOOLS</b><small>PHOTO • PDF • QR</small></span></a>
+  <nav><a href="#photo">Photo</a><a href="#pdf">PDF</a><a href="#qr">QR Code</a><a href="#about">About</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow">FREE ONLINE UTILITIES</div>
+  <h1>आपके सभी Photo और PDF Tools<br><em>एक ही जगह पर।</em></h1>
+  <p>फोटो का साइज कम करें, PDF बनाएं, PDF पेज को JPG में बदलें और वेबसाइट का QR कोड बनाएं।</p>
+  <a class="primary" href="#tools">टूल इस्तेमाल करें ↓</a>
+  <div class="privacy-note">🔒 आपकी फाइलें आपके ब्राउज़र में प्रोसेस होती हैं; इस शुरुआती संस्करण में सर्वर पर अपलोड नहीं होतीं।</div>
+</section>
+<section id="tools" class="tool-section">
+  <div class="section-head"><div><div class="eyebrow">CHOOSE A TOOL</div><h2>सभी टूल्स</h2></div><input id="search" type="search" placeholder="टूल खोजें…"></div>
+  <div class="tabs"><button class="tab active" data-tab="all">सभी</button><button class="tab" data-tab="photo">📸 Photo</button><button class="tab" data-tab="pdf">📄 PDF</button><button class="tab" data-tab="qr">🔗 QR Code</button></div>
+  <div class="cards" id="cards">
+    <button class="tool-card" data-category="photo" data-open="compress"><span>🗜️</span><b>Photo Compressor</b><small>फोटो का KB/MB कम करें</small></button>
+    <button class="tool-card" data-category="photo" data-open="resize"><span>📐</span><b>Photo Resize</b><small>पिक्सेल या KB के अनुसार आकार बदलें</small></button>
+    <button class="tool-card" data-category="photo" data-open="convert"><span>🖼️</span><b>JPG / PNG Converter</b><small>JPG, PNG और WebP में बदलें</small></button>
+    <button class="tool-card" data-category="photo" data-open="pdfmake"><span>📑</span><b>Photo to PDF</b><small>एक या कई फोटो से PDF बनाएं</small></button>
+    <button class="tool-card" data-category="pdf" data-open="pdftojpg"><span>📄</span><b>PDF to JPG</b><small>PDF के पेज JPG में डाउनलोड करें</small></button>
+    <button class="tool-card" data-category="pdf" data-open="merge"><span>🧩</span><b>Merge PDF</b><small>कई PDF को एक में जोड़ें</small></button>
+    <button class="tool-card" data-category="pdf" data-open="split"><span>✂️</span><b>Extract PDF Page</b><small>PDF से चुना हुआ पेज निकालें</small></button>
+    <button class="tool-card" data-category="qr" data-open="qr"><span>🔗</span><b>Website QR Generator</b><small>किसी भी वेबसाइट का QR बनाएं</small></button>
+    <button class="tool-card" data-category="photo" data-open="passport"><span>🪪</span><b>Passport Photo Crop</b><small>फोटो को पासपोर्ट अनुपात में क्रॉप करें</small></button>
+    <button class="tool-card" data-category="photo" data-open="background"><span>✨</span><b>AI Background Remover</b><small>बाहरी AI सेवा कनेक्ट करने के लिए तैयार</small></button>
+  </div>
+</section>
+
+<section class="workspace" id="workspace" hidden>
+  <div class="workspace-head"><div><div class="eyebrow">TOOL WORKSPACE</div><h2 id="toolTitle">Photo Compressor</h2></div><button id="closeTool" class="ghost">✕ बंद करें</button></div>
+  <div id="toolBody"></div>
+  <div id="status" role="status"></div>
+</section>
+<section id="about" class="about">
+  <div><div class="eyebrow">MADE FOR EVERYONE</div><h2>सरल, तेज और प्राइवेसी-फ्रेंडली</h2><p>JEEVAN AI TOOLS का उद्देश्य रोजमर्रा के फोटो, PDF और QR कामों को आसान बनाना है। कई टूल सीधे आपके डिवाइस में काम करते हैं।</p></div>
+  <div class="about-box"><b>हमेशा ध्यान रखें</b><p>बहुत बड़ी फाइलों के लिए आपके डिवाइस की मेमोरी और ब्राउज़र क्षमता मायने रखती है। संवेदनशील दस्तावेज़ केवल भरोसेमंद डिवाइस पर प्रोसेस करें।</p></div>
+</section>
+</main>
+<footer><b>JEEVAN AI TOOLS</b><span>© <span id="year"></span> • Free online utilities</span><div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="mailto:YOUR-EMAIL@example.com">Contact</a></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="app.js"></script>
+</body></html>
