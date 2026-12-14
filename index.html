@@ -48,9 +48,27 @@
   <div class="about-box"><b>हमेशा ध्यान रखें</b><p>बहुत बड़ी फाइलों के लिए आपके डिवाइस की मेमोरी और ब्राउज़र क्षमता मायने रखती है। संवेदनशील दस्तावेज़ केवल भरोसेमंद डिवाइस पर प्रोसेस करें।</p></div>
 </section>
 </main>
+
+<section id="support" style="max-width:900px;margin:36px auto;padding:28px 18px;text-align:center;background:#f4f7fb;border-radius:18px;color:#172033;">
+  <div class="eyebrow">SUPPORT THIS FREE WEBSITE</div>
+  <h2 style="margin:8px 0 10px;">JEEVAN AI TOOLS को सहयोग करें ❤️</h2>
+  <p style="margin:0 auto 16px;max-width:620px;">अगर ये मुफ्त टूल आपके काम आएँ, तो अपनी इच्छा से UPI द्वारा सहयोग कर सकते हैं। सहयोग करना पूरी तरह स्वैच्छिक है।</p>
+  <div id="supportQr" style="display:inline-block;background:#fff;padding:12px;border-radius:12px;min-width:224px;min-height:224px;"></div>
+  <p style="margin:12px 0 6px;"><b>UPI ID:</b> <span>rdxg1@ptyes</span></p>
+  <a href="upi://pay?pa=rdxg1%40ptyes&pn=JEEVAN%20AI%20TOOLS&cu=INR&tn=Support%20JEEVAN%20AI%20TOOLS" style="display:inline-block;margin:8px;padding:12px 22px;background:#1769e0;color:#fff;text-decoration:none;border-radius:10px;font-weight:700;">UPI से सहयोग करें</a>
+  <p style="font-size:13px;margin:8px 0 0;color:#526078;">भुगतान करने से पहले अपने UPI ऐप में प्राप्तकर्ता का नाम जाँच लें।</p>
+</section>
 <footer><b>JEEVAN AI TOOLS</b><span>© <span id="year"></span> • Free online utilities</span><div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="mailto:YOUR-EMAIL@example.com">Contact</a></div></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+(function(){
+  var box=document.getElementById('supportQr');
+  if(box && window.QRCode){
+    new QRCode(box,{text:'upi://pay?pa=rdxg1%40ptyes&pn=JEEVAN%20AI%20TOOLS&cu=INR&tn=Support%20JEEVAN%20AI%20TOOLS',width:200,height:200,colorDark:'#111827',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.M});
+  } else if(box) { box.textContent='QR कोड लोड नहीं हुआ। कृपया UPI बटन इस्तेमाल करें।'; }
+})();
+</script>
 <script src="app.js"></script>
 </body></html>
