@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="JEEVAN AI TOOLS PRO - Free online photo, PDF, text and utility tools.">
+<meta name="theme-color" content="#101827">
+<title>JEEVAN AI TOOLS PRO – Free Online Tools</title>
+<style>
+:root{--bg:#0b1220;--panel:#121e31;--panel2:#18263d;--text:#edf4ff;--muted:#a9b8cc;--brand:#6d8cff;--cyan:#35d5d0;--line:#293a54;--good:#35c98a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 10% 0%,#1a2b4b 0,transparent 34%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#0b1220ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}.logo{font-weight:900;font-size:20px;letter-spacing:.3px}.logo span{color:var(--cyan)}.nav small{color:var(--muted)}
+main{max-width:1180px;margin:auto;padding:26px 18px 60px}.hero{padding:32px 24px;border:1px solid #31496b;border-radius:24px;background:linear-gradient(125deg,#1c3152,#17263c 60%,#123a48);box-shadow:0 20px 55px #0004}.tag{display:inline-block;background:#24456b;color:#bceaff;padding:6px 11px;border-radius:30px;font-size:12px;font-weight:700}.hero h1{font-size:clamp(28px,5vw,48px);line-height:1.1;margin:15px 0 10px}.hero p{color:#c2d0e3;max-width:680px;line-height:1.7;margin:0}.search{margin-top:22px;display:flex;gap:10px;max-width:650px}.search input{flex:1;min-width:0}
+input,select,textarea,button{font:inherit}input,select,textarea{width:100%;background:#0b1525;border:1px solid #3a4e6b;color:var(--text);padding:12px 13px;border-radius:11px;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--cyan)}button{border:0;border-radius:11px;padding:11px 16px;background:linear-gradient(110deg,var(--brand),#536de0);color:white;font-weight:750;cursor:pointer}button.secondary{background:#263852;border:1px solid #405674}button.green{background:#087b65}button:disabled{opacity:.5;cursor:not-allowed}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:28px 0 14px}.section-head h2{margin:0;font-size:22px}.section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.tool-card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:17px;padding:17px;text-align:left;cursor:pointer;transition:.2s;min-height:145px}.tool-card:hover{transform:translateY(-3px);border-color:#718fff;box-shadow:0 12px 28px #0003}.tool-icon{font-size:27px}.tool-card h3{font-size:16px;margin:10px 0 5px}.tool-card p{color:var(--muted);font-size:13px;margin:0;line-height:1.5}
+.ad-slot{margin:24px 0;padding:15px;border:1px dashed #52627a;border-radius:13px;text-align:center;color:#8193ad;font-size:12px;min-height:70px}
+.workspace{display:none;margin-top:22px;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:20px}.workspace.active{display:block}.workspace h2{margin:0 0 6px}.workspace .desc{color:var(--muted);font-size:14px;margin:0 0 18px}.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field label{display:block;color:#c6d4e8;font-size:13px;margin-bottom:6px}.field.full{grid-column:1/-1}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}.output{margin-top:15px;padding:13px;background:#0a1423;border:1px solid var(--line);border-radius:12px;overflow-wrap:anywhere;white-space:pre-wrap;line-height:1.6}.preview{max-width:100%;max-height:380px;object-fit:contain;border-radius:10px;margin-top:12px;background:#07101d}.hint{font-size:12px;color:#9fb0c8;line-height:1.6;margin-top:12px}.status{color:var(--good);font-size:13px}.footer{border-top:1px solid var(--line);padding:25px 18px;text-align:center;color:var(--muted);font-size:13px}.footer a{color:#a9c4ff;text-decoration:none;margin:0 8px}.hidden{display:none!important}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.grid{grid-template-columns:1fr 1fr;gap:9px}.tool-card{padding:13px;min-height:140px}.tool-card h3{font-size:14px}.tool-card p{font-size:12px}.hero{padding:24px 17px}.search{flex-direction:column}.controls{grid-template-columns:1fr}.field.full{grid-column:auto}.nav small{display:none}main{padding:18px 12px 45px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="logo">JEEVAN <span>AI TOOLS</span> PRO</div><small>Free Online Tools · Hindi + English</small></div></header>
+<main>
+<section class="hero">
+<span class="tag">12 FREE ONLINE TOOLS</span>
+<h1>आपके सभी जरूरी टूल,<br>एक ही जगह!</h1>
+<p>फोटो एडिट करें, PDF तैयार करें, बोलकर लिखें और रोजमर्रा के काम आसान बनाएँ। अपनी फाइल चुनें और टूल इस्तेमाल करें।</p>
+<div class="search"><input id="search" type="search" placeholder="टूल खोजें... जैसे PDF, Photo, Age"><button onclick="filterTools()">खोजें</button></div>
+</section>
+<div class="section-head"><div><h2>हमारे टूल</h2><p>किसी टूल पर टैप करके इस्तेमाल शुरू करें</p></div></div>
+<div class="grid" id="toolGrid"></div>
+<div class="ad-slot">Advertisement Space · AdSense approval मिलने के बाद यहाँ अपना विज्ञापन कोड लगाएँ</div>
+<section class="workspace" id="workspace">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><div><h2 id="toolTitle">Tool</h2><p class="desc" id="toolDesc"></p></div><button class="secondary" onclick="closeTool()">✕ बंद करें</button></div>
+<div id="toolUI"></div><div id="result" class="output hidden"></div>
+<div id="previewArea"></div>
+</section>
+<section class="section-head"><div><h2>हमारे बारे में</h2><p>JEEVAN AI TOOLS PRO – सरल और उपयोगी ऑनलाइन टूल</p></div></section>
+<p class="hint">आपकी फाइलें जहाँ संभव हो, इसी ब्राउज़र में प्रोसेस होती हैं। कुछ सुविधाओं के लिए इंटरनेट, आधुनिक ब्राउज़र या अलग AI सेवा/API की जरूरत हो सकती है। संवेदनशील दस्तावेज़ अपलोड करने से पहले सावधानी रखें।</p>
+</main>
+<footer class="footer">© <span id="year"></span> JEEVAN AI TOOLS PRO · Made for everyone<br><br><a href="#" onclick="showInfo('Privacy Policy','हम अनावश्यक रूप से आपकी फाइलें अपने सर्वर पर सेव नहीं करते। इस वेबसाइट के कुछ टूल ब्राउज़र में काम करते हैं और कुछ बाहरी लाइब्रेरी/सेवाओं का उपयोग कर सकते हैं।')">Privacy Policy</a><a href="#" onclick="showInfo('Terms & Conditions','यह वेबसाइट सुविधा के लिए उपलब्ध है। परिणामों की शुद्धता जाँचें। किसी जरूरी या कानूनी काम के लिए आधिकारिक दस्तावेज़ों का उपयोग करें।')">Terms</a><a href="mailto:jeevan@example.com">Contact</a></footer>
+<script>
+const tools=[
+['bg','🪄','AI Background Remover','फोटो का बैकग्राउंड हटाएँ'],
+['passport','🪪','Passport Photo Maker','फोटो और 4×6 प्रिंट शीट बनाएँ'],
+['voice','🎙️','Voice to Text','बोलकर टेक्स्ट लिखें'],
+['pdf','📚','PDF Merge & Split','PDF जोड़ें या पेज निकालें'],
+['ocr','🔎','Image to Text OCR','फोटो से टेक्स्ट निकालें'],
+['enhance','✨','Photo HD Enhancer','फोटो की रोशनी और शार्पनेस सुधारें'],
+['font','🔤','Stylish Font Generator','स्टाइलिश अक्षर बनाएँ'],
+['imgpdf','📄','Image to PDF','फोटो को PDF में बदलें'],
+['sign','✍️','Signature Maker','डिजिटल हस्ताक्षर बनाएँ'],
+['age','🎂','Age Calculator','जन्मतिथि से उम्र निकालें'],
+['compress','🗜️','PDF Size Compressor','PDF का साइज कम करें'],
+['increase','📈','PDF Size Increase','PDF में फाइल साइज बढ़ाने हेतु डेटा जोड़ें']
+];
+const grid=document.getElementById('toolGrid');
+function render(list=tools){grid.innerHTML=list.map(t=>`<button class="tool-card" onclick="openTool('${t[0]}')"><div class="tool-icon">${t[1]}</div><h3>${t[2]}</h3><p>${t[3]}</p></button>`).join('')}
+function filterTools(){let q=document.getElementById('search').value.toLowerCase();render(tools.filter(t=>t.join(' ').toLowerCase().includes(q)))}
+document.getElementById('search').addEventListener('input',filterTools);render();document.getElementById('year').textContent=new Date().getFullYear();
+let current='',selectedFiles=[];
+const $=id=>document.getElementById(id);
+function fileField(label,id,multiple=false,accept='*/*'){return `<div class="field full"><label>${label}</label><input type="file" id="${id}" accept="${accept}" ${multiple?'multiple':''}></div>`}
+function btn(label,fn,cls=''){return `<button class="${cls}" onclick="${fn}">${label}</button>`}
+function openTool(id){current=id;selectedFiles=[];$('result').classList.add('hidden');$('result').textContent='';$('previewArea').innerHTML='';$('workspace').classList.add('active');$('toolTitle').textContent=tools.find(t=>t[0]===id)[2];$('toolDesc').textContent=tools.find(t=>t[0]===id)[3];$('toolUI').innerHTML=uiFor(id);$('workspace').scrollIntoView({behavior:'smooth',block:'start'});if(id==='sign')setupSignature()}
+function closeTool(){$('workspace').classList.remove('active')}
+function uiFor(id){
+switch(id){
+case'bg':return fileField('फोटो चुनें','file',false,'image/*')+`<div class="actions">${btn('फोटो खोलें',"previewImage('file')")}${btn('Background हटाने की जानकारी',"infoBg()",'secondary')}</div><p class="hint">नोट: असली AI background removal के लिए Remove.bg जैसी सेवा की API key या अलग AI मॉडल चाहिए। यह मुफ्त GitHub static पेज अकेले सुरक्षित AI प्रोसेसिंग नहीं कर सकता।</p>`;
+case'passport':return fileField('अपनी फोटो चुनें','file',false,'image/*')+`<div class="controls"><div class="field"><label>फोटो चौड़ाई (mm)</label><input id="pw" type="number" value="35"></div><div class="field"><label>फोटो ऊँचाई (mm)</label><input id="ph" type="number" value="45"></div></div><div class="actions">${btn('4×6 शीट बनाएँ',"passportSheet()")}</div><p class="hint">प्रिंट करते समय 4×6 inch और 100% / Actual size चुनें।</p>`;
+case'voice':return `<div class="field"><label>भाषा</label><select id="lang"><option value="hi-IN">हिंदी</option><option value="en-IN">English (India)</option><option value="gu-IN">ગુજરાતી</option></select></div><div class="actions">${btn('🎙️ बोलना शुरू करें',"startVoice()")}${btn('रोकें',"stopVoice()",'secondary')}</div><textarea id="voiceText" rows="6" placeholder="आपका बोला हुआ टेक्स्ट यहाँ आएगा..."></textarea><div class="actions">${btn('कॉपी करें',"copyText('voiceText')",'secondary')}</div><p class="hint">Voice typing के लिए ब्राउज़र में microphone permission और इंटरनेट की जरूरत हो सकती है।</p>`;
+case'pdf':return fileField('PDF फाइलें चुनें (एक से अधिक भी)','files',true,'.pdf')+`<div class="field"><label>काम चुनें</label><select id="pdfMode" onchange="togglePages()"><option value="merge">सभी PDF जोड़ें</option><option value="split">पहली PDF से चुने हुए पेज निकालें</option></select></div><div class="field hidden" id="pagesField"><label>पेज नंबर (उदाहरण: 1,3,5-7)</label><input id="pages" placeholder="1,3,5-7"></div><div class="actions">${btn('PDF तैयार करें',"processPdf()")}</div><p class="hint">PDF प्रोसेसिंग के लिए pdf-lib लाइब्रेरी इंटरनेट से लोड होती है।</p>`;
+case'ocr':return fileField('टेक्स्ट वाली फोटो चुनें','file',false,'image/*')+`<div class="actions">${btn('फोटो से टेक्स्ट निकालें',"runOCR()")}</div><p class="hint">OCR के लिए Tesseract.js डाउनलोड होगा। हिंदी भाषा डेटा लोड होने में समय लग सकता है।</p>`;
+case'enhance':return fileField('फोटो चुनें','file',false,'image/*')+`<div class="controls"><div class="field"><label>Brightness</label><input id="bright" type="range" min="50" max="180" value="110"></div><div class="field"><label>Contrast</label><input id="contrast" type="range" min="50" max="200" value="115"></div></div><div class="actions">${btn('फोटो सुधारें',"enhanceImage()")}</div><p class="hint">यह ब्राउज़र-आधारित सुधार है, AI से असली detail recovery नहीं।</p>`;
+case'font':return `<div class="field"><label>अपना टेक्स्ट लिखें</label><textarea id="fontText" rows="3" placeholder="अपना नाम लिखें...">JEEVAN AI TOOLS</textarea></div><div class="actions">${btn('स्टाइल बनाएँ',"makeFonts()")}</div>`;
+case'imgpdf':return fileField('एक या अधिक फोटो चुनें','files',true,'image/*')+`<div class="actions">${btn('PDF बनाएँ',"imagesToPdf()")}</div>`;
+case'sign':return `<p class="hint">नीचे बॉक्स में उंगली या माउस से हस्ताक्षर करें।</p><canvas id="sig" width="900" height="300" style="width:100%;background:white;border-radius:12px;touch-action:none"></canvas><div class="actions">${btn('हस्ताक्षर डाउनलोड करें',"saveSignature()")}${btn('साफ करें',"clearSignature()",'secondary')}</div>`;
+case'age':return `<div class="field"><label>जन्मतिथि चुनें</label><input id="dob" type="date"></div><div class="actions">${btn('उम्र निकालें',"calculateAge()")}</div>`;
+case'compress':case'increase':return fileField('PDF फाइल चुनें','file',false,'.pdf')+(id==='increase'?`<div class="field"><label>लगभग अतिरिक्त डेटा (KB)</label><input id="extra" type="number" min="1" max="5000" value="100"></div>`:'')+`<div class="actions">${btn(id==='compress'?'PDF Optimize करें':'PDF का साइज बढ़ाएँ',"adjustPdf('${id}')")}</div><p class="hint">${id==='compress'?'PDF को दोबारा सेव करने से कुछ फाइलों का साइज घट सकता है; इमेज की भारी compression की गारंटी नहीं।':'PDF में वैध attachment-जैसा अतिरिक्त डेटा जोड़ने की जगह यह टूल PDF के अंत में padding data जोड़ेगा; हर PDF reader इसे समान रूप से नहीं संभालता।'}</p>`;
+}
+}
+function showResult(s){$('result').textContent=s;$('result').classList.remove('hidden')}
+function showInfo(title,msg){alert(title+'\n\n'+msg)}
+function infoBg(){showResult('असली AI background removal के लिए बाहरी AI सेवा/API चाहिए। इस वेबसाइट में API key सार्वजनिक HTML में डालना सुरक्षित नहीं है।')}
+function previewImage(id){let f=$(id).files[0];if(!f)return showResult('पहले फोटो चुनें।');$('previewArea').innerHTML=`<img class="preview" src="${URL.createObjectURL(f)}">`}
+function downloadBlob(blob,name){let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}
+function copyText(id){$(id).select();document.execCommand('copy');showResult('टेक्स्ट कॉपी हो गया।')}
+function startVoice(){let SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)return showResult('आपका ब्राउज़र Speech Recognition सपोर्ट नहीं करता। Android Chrome में कोशिश करें।');window.rec=new SR();rec.lang=$('lang').value;rec.continuous=true;rec.interimResults=true;rec.onresult=e=>{let s='';for(let i=0;i<e.results.length;i++)s+=e.results[i][0].transcript+(e.results[i].isFinal?' ':'');$('voiceText').value=s};rec.onerror=e=>showResult('माइक्रोफोन त्रुटि: '+e.error);rec.start();showResult('सुन रहा है... बोलना शुरू करें।')}
+function stopVoice(){if(window.rec)rec.stop()}
+function loadScript(src){return new Promise((resolve,reject)=>{let s=document.createElement('script');s.src=src;s.onload=resolve;s.onerror=reject;document.head.appendChild(s)})}
+async function pdfLib(){if(!window.PDFLib)await loadScript('https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js');return PDFLib}
+function togglePages(){$('pagesField').classList.toggle('hidden',$('pdfMode').value!=='split')}
+async function processPdf(){try{let fs=[...$('files').files];if(!fs.length)return showResult('PDF फाइल चुनें।');let L=await pdfLib(),out=await L.PDFDocument.create();if($('pdfMode').value==='merge'){for(let f of fs){let src=await L.PDFDocument.load(await f.arrayBuffer());let pages=await out.copyPages(src,src.getPageIndices());pages.forEach(p=>out.addPage(p))}}else{let src=await L.PDFDocument.load(await fs[0].arrayBuffer()),nums=parsePageList($('pages').value,src.getPageCount());if(!nums.length)throw Error('सही पेज नंबर लिखें।');let pages=await out.copyPages(src,nums.map(n=>n-1));pages.forEach(p=>out.addPage(p))}downloadBlob(new Blob([await out.save()],{type:'application/pdf'}),'jeevan-pdf.pdf');showResult('आपकी PDF तैयार है और डाउनलोड शुरू हो गया।')}catch(e){showResult('त्रुटि: '+e.message)}}
+function parsePageList(s,max){let a=new Set();s.split(',').forEach(x=>{let m=x.trim().match(/^(\d+)(?:-(\d+))?$/);if(m){let st=+m[1],en=+(m[2]||m[1]);for(let n=Math.min(st,en);n<=Math.max(st,en);n++)if(n>=1&&n<=max)a.add(n)}});return [...a].sort((a,b)=>a-b)}
+async function runOCR(){let f=$('file').files[0];if(!f)return showResult('पहले फोटो चुनें।');try{if(!window.Tesseract)await loadScript('https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js');showResult('OCR चल रहा है... भाषा डेटा डाउनलोड हो रहा है।');let lang='hin+eng';let r=await Tesseract.recognize(f,lang,{logger:m=>{if(m.status)showResult(m.status+' '+Math.round((m.progress||0)*100)+'%')}});showResult(r.data.text||'कोई टेक्स्ट नहीं मिला।')}catch(e){showResult('OCR त्रुटि: '+e.message+' हिंदी डेटा उपलब्ध न हो तो अंग्रेजी फोटो से कोशिश करें।')}}
+function canvasFromFile(f,cb){let im=new Image();im.onload=()=>{let c=document.createElement('canvas');c.width=im.naturalWidth;c.height=im.naturalHeight;c.getContext('2d').drawImage(im,0,0);cb(c,im)};im.src=URL.createObjectURL(f)}
+function passportSheet(){let f=$('file').files[0];if(!f)return showResult('फोटो चुनें।');canvasFromFile(f,(src)=>{let c=document.createElement('canvas'),ctx=c.getContext('2d');c.width=1800;c.height=1200;ctx.fillStyle='white';ctx.fillRect(0,0,c.width,c.height);let w=+($('pw').value||35)*8,h=+($('ph').value||45)*8,cols=Math.floor(1800/(w+30)),rows=Math.floor(1200/(h+30));if(cols<1||rows<1)return showResult('फोटो का आकार सही नहीं है।');for(let y=0;y<rows;y++)for(let x=0;x<cols;x++)ctx.drawImage(src,x*(w+30)+15,y*(h+30)+15,w,h);c.toBlob(b=>downloadBlob(b,'passport-4x6.jpg'),'image/jpeg',.95);showResult(`${cols*rows} फोटो की 4×6 शीट तैयार है।`)})}
+function enhanceImage(){let f=$('file').files[0];if(!f)return showResult('फोटो चुनें।');canvasFromFile(f,c=>{let ctx=c.getContext('2d'),im=ctx.getImageData(0,0,c.width,c.height),b=+$('bright').value/100,co=+$('contrast').value/100;for(let i=0;i<im.data.length;i+=4)for(let k=0;k<3;k++)im.data[i+k]=Math.max(0,Math.min(255,((im.data[i+k]-128)*co+128)*b));ctx.putImageData(im,0,0);c.toBlob(blob=>downloadBlob(blob,'enhanced-photo.jpg'),'image/jpeg',.95);$('previewArea').innerHTML=`<img class="preview" src="${c.toDataURL('image/jpeg',.92)}">`;showResult('फोटो सुधारकर डाउनलोड के लिए तैयार है।')})}
+async function imagesToPdf(){let fs=[...$('files').files];if(!fs.length)return showResult('फोटो चुनें।');try{let L=await pdfLib(),pdf=await L.PDFDocument.create();for(let f of fs){let bytes=await f.arrayBuffer(),img;if(f.type==='image/png')img=await pdf.embedPng(bytes);else if(f.type==='image/jpeg')img=await pdf.embedJpg(bytes);else{let data=await new Promise(res=>{let im=new Image();im.onload=()=>{let c=document.createElement('canvas');c.width=im.width;c.height=im.height;c.getContext('2d').drawImage(im,0,0);c.toBlob(b=>res(b),'image/jpeg',.92)};im.src=URL.createObjectURL(f)});img=await pdf.embedJpg(await data.arrayBuffer())}let page=pdf.addPage([img.width,img.height]);page.drawImage(img,{x:0,y:0,width:img.width,height:img.height})}downloadBlob(new Blob([await pdf.save()],{type:'application/pdf'}),'images-to-pdf.pdf');showResult('Image PDF तैयार है।')}catch(e){showResult('त्रुटि: '+e.message)}}
+function makeFonts(){let s=$('fontText').value;if(!s.trim())return showResult('पहले टेक्स्ट लिखें।');let styles=[s.toUpperCase(),s.toLowerCase(),'★ '+s+' ★','『 '+s+' 』','꧁ '+s+' ꧂','✦ '+s+' ✦','【 '+s+' 】','➤ '+s,'♡ '+s+' ♡'];$('result').textContent=styles.join('\n\n');$('result').classList.remove('hidden')}
+function setupSignature(){let c=$('sig'),ctx=c.getContext('2d');ctx.strokeStyle='#111';ctx.lineWidth=5;ctx.lineCap='round';let drawing=false;function pos(e){let r=c.getBoundingClientRect(),p=e.touches?e.touches[0]:e;return{x:(p.clientX-r.left)*c.width/r.width,y:(p.clientY-r.top)*c.height/r.height}}function start(e){drawing=true;let p=pos(e);ctx.beginPath();ctx.moveTo(p.x,p.y);e.preventDefault()}function move(e){if(!drawing)return;let p=pos(e);ctx.lineTo(p.x,p.y);ctx.stroke();e.preventDefault()}function end(){drawing=false}c.onpointerdown=start;c.onpointermove=move;c.onpointerup=end;c.onpointerleave=end}
+function clearSignature(){let c=$('sig');c.getContext('2d').clearRect(0,0,c.width,c.height)}
+function saveSignature(){$('sig').toBlob(b=>downloadBlob(b,'my-signature.png'))}
+function calculateAge(){let v=$('dob').value;if(!v)return showResult('जन्मतिथि चुनें।');let d=new Date(v+'T00:00:00'),now=new Date();if(d>now)return showResult('जन्मतिथि भविष्य की नहीं हो सकती।');let y=now.getFullYear()-d.getFullYear(),m=now.getMonth()-d.getMonth(),day=now.getDate()-d.getDate();if(day<0){m--;day+=new Date(now.getFullYear(),now.getMonth(),0).getDate()}if(m<0){y--;m+=12}showResult(`आपकी उम्र: ${y} साल, ${m} महीने और ${day} दिन।`)}
+async function adjustPdf(mode){let f=$('file').files[0];if(!f)return showResult('PDF चुनें।');try{let L=await pdfLib(),doc=await L.PDFDocument.load(await f.arrayBuffer());if(mode==='increase'){let kb=Math.min(5000,Math.max(1,+$('extra').value||100));doc.setSubject((doc.getSubject()||'')+' '.repeat(kb*1024))}let bytes=await doc.save({useObjectStreams:true});downloadBlob(new Blob([bytes],{type:'application/pdf'}),mode==='compress'?'compressed.pdf':'increased-size.pdf');showResult(`मूल साइज: ${(f.size/1024).toFixed(1)} KB\nनई साइज: ${(bytes.length/1024).toFixed(1)} KB\nनोट: साइज कम होना PDF की संरचना पर निर्भर करता है।`)}catch(e){showResult('त्रुटि: '+e.message)}}
+</script>
+</body></html>
